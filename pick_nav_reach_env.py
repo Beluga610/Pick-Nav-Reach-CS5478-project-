@@ -7,7 +7,6 @@ import trimesh
 from pathlib import Path
 from maze_utils import generate_maze_map, add_left_room_to_maze, create_maze_urdf
 from copy import deepcopy
-from keyboard_control import KeyBoardController
 from utils import closest_joint_values
 
 from solution import Agent
