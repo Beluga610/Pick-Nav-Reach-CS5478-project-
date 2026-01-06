@@ -1,6 +1,5 @@
 # Pick-Nav-Reach-CS5478-project
-cs5478 default project of 25/26 sem1
-
+*Originally developed as part of NUS CS5478 project, and extended as a personal project.*
 
 In this project, the task is to:
 
